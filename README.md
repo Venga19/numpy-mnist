@@ -5,4 +5,4 @@ Trying to train a AI on MNIST in pure numpy
 Simplest implementation , No hidden layers , Accuracy = 86.22%
 
 ## VERSION 2
-Slightly better implementation , No hidden layers , Cross entropy , Accuracy = 92.35%
+Slightly better implementation , No hidden layers , Cross entropy , used Cupy instead of numpy to increase calculation speed and and decrease coil whine , Accuracy = 92.35%
