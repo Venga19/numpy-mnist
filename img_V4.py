@@ -29,15 +29,11 @@ for epoch in range(1,epochs+1):
     perm = np.random.permutation(N)
     x_rand = x_train[:,perm]
     y_rand = y_train[:,perm]
-    for start in range(0,((N//batch_size)*batch_size)+1,batch_size):
-        if(start == (N//batch_size)*batch_size):
-            x_in = x_rand[:,start:]
-            y_in = y_rand[:,start:]
-        else:
-            x_in = x_rand[:,start:start+batch_size]
-            y_in = y_rand[:,start:start+batch_size]
+    for start in range(0,N,batch_size):
+        x_in = x_rand[:,start:start+batch_size]
+        y_in = y_rand[:,start:start+batch_size]
         Z1 = W1@x_in + B1
-        A1 = np.maximum(W1@x_in + B1,0)
+        A1 = np.maximum(Z1,0)
         y_cap = softmax(W2@(A1) + B2)
         dZ2 = (y_cap-y_in)/ x_in.shape[1]
         dZ1 = (Z1>0)*(W2.T@dZ2)
