@@ -9,3 +9,6 @@ Slightly better implementation , No hidden layers , Cross entropy , used Cupy in
 
 ## VERSION 3
 1 hidden layers (784->67->10) , float32 instead of float to reduce memory use , Accuracy = Around 96.5%
+
+## VERSION 4
+hidden layer + cross entropy + Stochastic Gradient Descent (SGD) , Accuracy = Around 97.5%
