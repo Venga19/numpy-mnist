@@ -1,5 +1,5 @@
 # MNIST in numpy
-Trying to train a AI on MNIST in pure numpy 
+Training a neural network on MNIST from scratch in pure NumPy/CuPy
 
 ## VERSION 1 
 Simplest implementation , No hidden layers , Accuracy = 86.22%
